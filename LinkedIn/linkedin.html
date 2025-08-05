@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/icon" href="6RA1Ax4__400x400.jpg" >
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <title>LinkedIn</title>
+
+    <style>
+        .nav1 {
+            display: flex;
+            justify-content: space-between;
+            padding: 0;
+            margin: 0;
+            margin-left: 100px;
+            margin-right: 80px;
+            margin-top: 10px;
+            align-items: center;
+            cursor: pointer;
+
+        }
+
+        .nav2 {
+            display: flex;
+            gap: 30px;
+            cursor:pointer;
+            color:rgb(97, 96, 96);
+        }
+        
+        .nav2 div:hover{
+            color:rgb(14, 14, 14);
+        }
+        .content {
+            display: flex;
+            margin-left: 100px;
+            margin-top: 10px;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .image2{
+            width:500px;
+            height: 500px;
+        }
+
+        .join {
+            border: none;
+            background-color: white;
+            cursor: pointer;
+            border-radius: 20px;
+            padding:10px 20px;
+            font-weight: bold;
+        }
+        .join:hover{
+            background-color:  rgb(230, 230, 230);
+        }
+        .sign{
+            border: 1px solid black;
+            border-radius: 20px;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-color: rgb(19, 120, 143);
+            color:rgb(19, 120, 143) ;
+            background-color: white;
+            font-weight: bold;
+        }
+        .sign:hover{
+            background-color: rgb(230, 230, 230) ;
+        }
+
+        .head {
+            font-size: 40px;
+            color: #6e606e;
+            font-family: 'Source San Pro',sans-serif;
+    
+        }
+
+        input {
+            width: 278px;
+            height: 30px;
+        }
+        input:hover{
+            background-color: rgb(220, 218, 218);
+        }
+
+        .sign2 {
+            border: none;
+            background-color: rgba(2, 2, 223, 0.694);
+            padding: 14px 120px;
+            border-radius: 100px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .sign2:hover{
+            background-color: rgb(115, 115, 245);
+        }
+
+        a {
+            text-decoration: none;
+
+        }
+        a:hover{
+            text-decoration:underline;
+        }
+
+        .google {
+            border-radius: 80px;
+            padding: 8px 72px;
+            background-color: white;
+            border: 1px solid black;
+            cursor: pointer;
+        
+        }
+        .google:hover{
+            background-color: rgb(230, 230, 230) ;
+        }
+
+        .footer {
+            border-radius: 80px;
+            padding: 12px 64px;
+            background-color: white;
+            border:1px solid black;
+            cursor: pointer;
+
+        }
+        .footer:hover{
+            background-color: rgb(230, 230, 230);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav1">
+        <div class="linkedinimage">
+            <img width="110" height="30" src="link.webp.jpg">
+        </div>
+        <div class="nav2">
+            
+            <div>
+                <center>
+                <i class="fa-solid fa-compass"></i><br>
+                Discover
+            </center>
+            </div>
+            <div><center>
+                <i class="fa-solid fa-users"></i><br>
+                People</center>
+            </div>
+            <div><center>
+                <i class="fa-solid fa-chalkboard"></i><br>
+                Learning</center>
+            </div>
+            <div><center>
+                <i class="fa-solid fa-briefcase"></i><br>
+                Jobs</center>
+            </div>
+            <div>
+                <button class="join">Join now</button>
+            </div>
+            <div>
+                <button class="sign">Sign in</button>
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <div class="content">
+        <div class="content2">
+        <div class="head">Welcome to your<br> professional community
+        </div>
+        <br>
+        <div>
+            <form>
+                <label for="mail">Email or Phone</label><br>
+                <input type="text" id="text"><br><br>
+                <label for="pass">Password</label><br>
+                <input type="password" id="pass" >
+            </form>
+        </div>
+        <br>
+        <div>
+            <button class="sign2">Sign in</button>
+        </div><br>
+        <div>
+            <a href="frontpage.html">Forgot password?</a>
+        </div>
+        <br>
+
+        <div>
+            <button class="google" ><img width="20" src="icons8-google-48.png">
+            <span>Sign in with Google</span>
+        </button>
+        </div><br>
+    
+        <div>
+            <button class="footer">New to Linkedin? Join now</button>
+        </div>
+    </div>
+
+    <div >
+        <img class="image2" src="linkedin.svg.svg">
+    </div>
+
+    </div>
+
+</body>
+
+</html>
